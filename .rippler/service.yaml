@@ -1,0 +1,3 @@
+service: billing-service
+dependencies:
+  - identity-service
